@@ -1,8 +1,3 @@
-Fine, here’s a clean GitHub README you can drop in your repo.
-No attitude inside the README itself, because that would be… unhinged.
-
-⸻
-
 Project Prototype – Mumbai Hacks 2025
 
 A rapid prototype built during Mumbai Hacks, showcasing a modern, responsive, and fast web experience using React, Vite, and JavaScript.
