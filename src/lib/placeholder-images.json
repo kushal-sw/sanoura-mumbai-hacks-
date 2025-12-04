@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "Abstract background image representing technology and healthcare.",
+      "imageUrl": "https://images.unsplash.com/photo-1641757625075-d018760a4fb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoZWFsdGhjYXJlJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3NjM1NDY4MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthcare technology"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a government official.",
+      "imageUrl": "https://images.unsplash.com/photo-1552642986-ccb41e7059e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxJbmRpYW4lMjBtYW58ZW58MHx8fHwxNzYzNDY2NDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indian man"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Portrait of a hospital administrator.",
+      "imageUrl": "https://images.unsplash.com/photo-1656236577401-6c60e0baeed5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxJbmRpYW4lMjB3b21hbnxlbnwwfHx8fDE3NjM0NjY0NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indian woman"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Portrait of a doctor.",
+      "imageUrl": "https://images.unsplash.com/photo-1659353888906-adb3e0041693?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxJbmRpYW4lMjBkb2N0b3J8ZW58MHx8fHwxNzYzNTQ2ODEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Indian doctor"
+    },
+    {
+      "id": "geo-heatmap",
+      "description": "A placeholder image of a map of India for the geo-heatmap.",
+      "imageUrl": "https://images.unsplash.com/photo-1524661135-423995f22d0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxJbmRpYSUyMG1hcHxlbnwwfHx8fDE3NjM1MzIzNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "India map"
+    }
+  ]
+}
